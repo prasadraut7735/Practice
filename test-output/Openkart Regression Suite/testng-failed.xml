@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="4" parallel="tests" name="Failed suite [Openkart Regression Suite]" verbose="10">
+  <test thread-count="4" parallel="tests" name="AccountTest(failed)" verbose="10">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="com.qa.practice.tests.AccountPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="accPageSetup"/>
+          <include name="accPageUrlTest"/>
+          <include name="accPageTitleTest"/>
+          <include name="setUp"/>
+          <include name="accPageHeaderTest"/>
+        </methods>
+      </class> <!-- com.qa.practice.tests.AccountPageTest -->
+    </classes>
+  </test> <!-- AccountTest(failed) -->
+  <test thread-count="4" parallel="tests" name="ProductInfoTest(failed)" verbose="10">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.qa.practice.tests.ProductInfoTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="productInfoSetup"/>
+          <include name="productInformationTest"/>
+          <include name="searchResultTest"/>
+          <include name="productImagesCountTest"/>
+        </methods>
+      </class> <!-- com.qa.practice.tests.ProductInfoTest -->
+    </classes>
+  </test> <!-- ProductInfoTest(failed) -->
+  <test thread-count="4" parallel="tests" name="RegistrationPageTest(failed)" verbose="10">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.qa.practice.tests.RegistrationPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="regPageSetUp"/>
+          <include name="setUp"/>
+          <include name="userRegistrationTest"/>
+        </methods>
+      </class> <!-- com.qa.practice.tests.RegistrationPageTest -->
+    </classes>
+  </test> <!-- RegistrationPageTest(failed) -->
+  <test thread-count="4" parallel="tests" name="SearchTest(failed)" verbose="10">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.qa.practice.tests.SearchTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="searchSetup"/>
+          <include name="setUp"/>
+          <include name="searchResultTest"/>
+        </methods>
+      </class> <!-- com.qa.practice.tests.SearchTest -->
+    </classes>
+  </test> <!-- SearchTest(failed) -->
+  <test thread-count="4" parallel="tests" name="LoginTest(failed)" verbose="10">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.qa.practice.tests.LoginPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ForgetPwdLinkExistTest"/>
+          <include name="setUp"/>
+          <include name="loginTest"/>
+        </methods>
+      </class> <!-- com.qa.practice.tests.LoginPageTest -->
+    </classes>
+  </test> <!-- LoginTest(failed) -->
+</suite> <!-- Failed suite [Openkart Regression Suite] -->
